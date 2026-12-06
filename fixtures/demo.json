@@ -1,0 +1,19 @@
+{
+  "label": "Synthetic offline example; not a real prospect or a live AI response",
+  "evidence": [
+    {
+      "source_url": "https://example.com/practice-project/readme",
+      "text": "Reusing an event ID produces a duplicate response."
+    }
+  ],
+  "hook": {
+    "quote": "Reusing an event ID produces a duplicate response.",
+    "source_url": "https://example.com/practice-project/readme"
+  },
+  "draft": {
+    "subject": "Checklist idea for duplicate-event testing",
+    "body": "Hi Demo Learner,\n\nYour practice README describes returning a duplicate response when an event ID is reused. I'm considering creating a free checklist for testing duplicate-event handling. Would that be useful for your project?\n\nBest,\nPractice Sender",
+    "quote": "Reusing an event ID produces a duplicate response.",
+    "source_url": "https://example.com/practice-project/readme"
+  }
+}
