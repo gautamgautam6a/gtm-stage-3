@@ -28,7 +28,7 @@ def main():
     }
     if result["status"] == "needs_review":
         output_record["proposed_observation"] = OBSERVATION
-        output_record["practice_offer"] = "A free checklist for testing duplicate-event handling."
+        output_record["practice_offer"] = "A free checklist for testing webhook retries and duplicate-event handling."
         output_record["offer_status"] = "idea_only_checklist_not_created"
         output_record["manual_fit_assessment"] = (
             "The checklist topic relates to the documented behavior. "
